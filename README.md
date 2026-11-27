@@ -31,6 +31,33 @@
   <img src="https://img.shields.io/badge/Paymob-0A6EBD?style=flat-square" alt="Paymob" />
 </p>
 
+## Open Source
+
+### Merged upstream
+
+| Project | Stars | Contribution |
+| --- | --- | --- |
+| [caddyserver/caddy](https://github.com/caddyserver/caddy) | ![stars](https://img.shields.io/github/stars/caddyserver/caddy?style=flat-square&label=&color=30363d) | [reverseproxy: strip hop-by-hop headers from interim responses](https://github.com/caddyserver/caddy/pull/8256) |
+| [nestjs/nest](https://github.com/nestjs/nest) | ![stars](https://img.shields.io/github/stars/nestjs/nest?style=flat-square&label=&color=30363d) | [microservices: handle malformed Kafka reply assigner member metadata](https://github.com/nestjs/nest/pull/18182) |
+| [typeorm/typeorm](https://github.com/typeorm/typeorm) | ![stars](https://img.shields.io/github/stars/typeorm/typeorm?style=flat-square&label=&color=30363d) | [docs: document the simple-enum column type](https://github.com/typeorm/typeorm/pull/12981) |
+| [tokio-rs/axum](https://github.com/tokio-rs/axum) | ![stars](https://img.shields.io/github/stars/tokio-rs/axum?style=flat-square&label=&color=30363d) | [Resolve RustSec advisories in lockfiles](https://github.com/tokio-rs/axum/pull/3977) |
+| [nestjs/idempotency](https://github.com/nestjs/idempotency) | ![stars](https://img.shields.io/github/stars/nestjs/idempotency?style=flat-square&label=&color=30363d) | [testing: add a lock TTL option to the store contract](https://github.com/nestjs/idempotency/pull/28) |
+| [duxlabs-dev/dux-plugin-registry](https://github.com/duxlabs-dev/dux-plugin-registry) | ![stars](https://img.shields.io/github/stars/duxlabs-dev/dux-plugin-registry?style=flat-square&label=&color=30363d) | [Add Sisyphus plugin listing](https://github.com/duxlabs-dev/dux-plugin-registry/pull/1171) |
+
+### Open PRs (in review)
+
+- [kubernetes/kubernetes#143443](https://github.com/kubernetes/kubernetes/pull/143443) applyconfiguration-gen: fix setters for shadowed promoted fields
+- [kubernetes/kubernetes#143282](https://github.com/kubernetes/kubernetes/pull/143282) Fix use of in-cluster config when client configuration flags are set
+- [trycua/cua#5681](https://github.com/trycua/cua/pull/5681) fix(cua-driver): warn when pruning referenced release dirs
+- [date-fns/date-fns#4363](https://github.com/date-fns/date-fns/pull/4363) fix(eachHourOfInterval): avoid infinite loop on fractional step
+- [charmbracelet/glow#1052](https://github.com/charmbracelet/glow/pull/1052) fix: load generated config on first run
+- [storytold/artcraft#2208](https://github.com/storytold/artcraft/pull/2208) fix: tag world generation tasks as GaussianGeneration
+- [denysdovhan/wtfjs#351](https://github.com/denysdovhan/wtfjs/pull/351) docs: fix grammar in arrow function examples
+
+### Maintaining
+
+- [dms-sisyphus](https://github.com/SssiiiSssii1/dms-sisyphus) ![MIT](https://img.shields.io/badge/license-MIT-238636?style=flat-square) Endless keyboard-activity companion for DMS: Sisyphus pushes a boulder uphill.
+
 ## GitHub
 
 <p align="center">
