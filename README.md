@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/SssiiiSssii1">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Software+engineer+%7C+3%2B+years+shipping+to+production;Backend+systems%2C+APIs+and+the+glue+between+them;TypeScript+%2F+Node.js+%7C+Go+%7C+Rust" alt="What I do" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=800&lines=Software+engineer+%7C+3%2B+years+shipping+to+production;Backend+systems%2C+APIs+and+the+glue+between+them;TypeScript+%2F+Node.js+%7C+Go+%7C+Rust" alt="What I do" />
   </a>
 </p>
 
@@ -42,7 +42,7 @@
 
 <p align="center">
   <a href="mailto:mohamedbenahmedabdelfattah@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://diphro-ak07u4kx3-si-si3.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://diphro-me.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.youtube.com/@Diphro_1"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
   <a href="https://www.linkedin.com/in/mhamedahmed"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/SssiiiSssii1"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
