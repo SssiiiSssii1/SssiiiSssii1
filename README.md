@@ -43,6 +43,7 @@
 | [tokio-rs/axum](https://github.com/tokio-rs/axum) | ![stars](https://img.shields.io/github/stars/tokio-rs/axum?style=flat-square&label=&color=30363d) | [Resolve RustSec advisories in lockfiles](https://github.com/tokio-rs/axum/pull/3977) |
 | [nestjs/idempotency](https://github.com/nestjs/idempotency) | ![stars](https://img.shields.io/github/stars/nestjs/idempotency?style=flat-square&label=&color=30363d) | [testing: add a lock TTL option to the store contract](https://github.com/nestjs/idempotency/pull/28) |
 | [duxlabs-dev/dux-plugin-registry](https://github.com/duxlabs-dev/dux-plugin-registry) | ![stars](https://img.shields.io/github/stars/duxlabs-dev/dux-plugin-registry?style=flat-square&label=&color=30363d) | [Add Sisyphus plugin listing](https://github.com/duxlabs-dev/dux-plugin-registry/pull/1171) |
+| [gitlab-org/gitlab](https://gitlab.com/gitlab-org/gitlab) | ![stars](https://img.shields.io/gitlab/stars/gitlab-org%2Fgitlab?style=flat-square&label=&color=30363d) | [Fix secrets specs: switch actor from Developer to Reporter](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/259509) |
 
 ### Open PRs (in review)
 
@@ -73,6 +74,7 @@
   <a href="https://www.youtube.com/@Diphro_1"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
   <a href="https://www.linkedin.com/in/mhamedahmed"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/SssiiiSssii1"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://gitlab.com/SssiiiSssii1"><img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" /></a>
 </p>
 
 <p align="center">
