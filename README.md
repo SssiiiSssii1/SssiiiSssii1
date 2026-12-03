@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/SssiiiSssii1/SssiiiSssii1/main/assets/pixel-room.svg" alt="Pixel room" width="800" />
+  <img src="https://raw.githubusercontent.com/SssiiiSssii1/SssiiiSssii1/main/assets/1-pixel-room.svg" alt="Pixel room" width="800" />
 </p>
 
 <p align="center">
