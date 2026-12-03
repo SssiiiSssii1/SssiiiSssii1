@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="https://raw.githubusercontent.com/SssiiiSssii1/SssiiiSssii1/main/assets/pixel-room.svg" alt="Pixel room" width="800" />
+</p>
+
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:24243e,100:3b2f63&height=180&section=header&text=Mohamed%20Ahmed&fontSize=48&fontColor=ffffff&fontAlignY=32&desc=Software%20Engineer%20%C2%B7%20TypeScript%20%C2%B7%20Go%20%C2%B7%20Rust&descAlignY=58&descSize=16" alt="Mohamed Ahmed" />
 </p>
 
